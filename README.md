@@ -95,7 +95,7 @@ Each module has its own responsibilities, making the application easier to maint
 ```text
 Online-Book-Store-Backend/
 │
-├── config/
+├
 │
 ├── models/
 │   ├── userschema.js
